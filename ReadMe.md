@@ -1,6 +1,6 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Developer!;Game/Level+Designer;Ezgi+Karalı&center=true&size=25">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Product Specialist!;Software+Developer!;Ezgi+Karalı&center=true&size=25">
   </a>
 </h1>
 from Turkey/Istanbul
@@ -8,10 +8,10 @@ from Turkey/Istanbul
 # 💫 About Me: 
 - 🔭 I've worked on Front End projects and currently working as a Game/Level Designer while learning Unity for Game Development.
 - 📙 I graduated from Yıldız Technical University as Biomedical Engineer.
--  ⚡ I have been a student-athlete since I was young, participating in basketball and swimming. Currently, I am a wide receiver for the Yildiz Stallions flag football team. 
+- ⚡ I have been a student-athlete since I was young, participating in basketball and swimming. Currently, I am a wide receiver for the Koç Rams flag football team. 
 - 🌱 I am very passionate about gaming industry and I continue to learn the maximum capacity of this industry holds.
 - 💬 Ask me about my profile or projects on my repositories if I can make it better. 
-- 📫 You can find me on LinkedIn
+- 📫 You can find me on LinkedIn.
 
 
 
